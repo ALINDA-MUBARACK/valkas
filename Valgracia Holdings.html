@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Valgracia Holdings</title>
+<meta name="description" content="Valgracia Holdings is an international diversified holding company building independent enterprises and strategic investments.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%230c1a30'/%3E%3Cpath d='M9 10l11 21 11-21' fill='none' stroke='%23c8a96a' stroke-width='3'/%3E%3Cpath d='M20 6v15' stroke='%23c8a96a' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0c1a30;--navy2:#13264a;--gold:#c8a96a;--bg:#f7f4ec;--card:#fffdf8;--ink:#23262d;--mute:#5d626c;--line:#ddd6c4;--hbg:#0c1a30;--hink:#f7f4ec;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--card:#101e36;--ink:#ece8dc;--mute:#a4abba;--line:#243553;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a1424;--card:#101e36;--ink:#ece8dc;--mute:#a4abba;--line:#243553;color-scheme:dark}
+html{height:100%;scroll-padding-top:5rem}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .6em}
+h1{font-size:clamp(2.6rem,7vw,5rem)}h2{font-size:clamp(1.9rem,4vw,2.8rem)}h3{font-size:1.45rem}
+p{margin:0 0 1em;max-width:62ch}a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header{position:sticky;top:0;z-index:20;background:var(--hbg);color:var(--hink);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--gold);margin-right:auto}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.92rem;opacity:.85;padding:.3rem 0;border-bottom:1px solid transparent}
+nav a:hover,nav a[aria-current]{opacity:1;border-color:var(--gold)}
+.btn{display:inline-block;padding:.75rem 1.4rem;border:1px solid var(--gold);background:var(--gold);color:#0c1a30;text-decoration:none;font-weight:600;font-size:.95rem;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:inherit}
+.btn.sm{padding:.45rem .9rem;font-size:.85rem}
+#menu{display:none;background:none;border:1px solid var(--gold);color:var(--hink);padding:.4rem .8rem;font:inherit}
+@media(max-width:900px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--hbg);padding:1rem 1.25rem;flex-direction:column}nav.open{display:flex}header .btn.sm{display:none}}
+.hero{background:var(--navy);color:#f7f4ec;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;padding-top:4.5rem;padding-bottom:4.5rem}
+.hero p{color:#cfd3dc}.hero .tag{color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:1.5rem;margin-bottom:1rem}
+.hero svg{width:100%;height:auto;max-height:420px}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+.row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+section{padding:4rem 0}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);padding:1.3rem;text-decoration:none;display:block;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.alt .card{background:var(--bg)}
+a.card:hover,button.card:hover{border-color:var(--gold)}
+.card h3{margin-bottom:.3rem}.card p{font-size:.93rem;color:var(--mute);margin:0 0 .6rem}
+.chip{display:inline-block;font-size:.78rem;border:1px solid var(--gold);padding:.1rem .55rem;color:var(--mute)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem}
+.three div{border-top:2px solid var(--gold);padding-top:1rem}
+.page-h{background:var(--navy);color:#f7f4ec;padding:3.5rem 0}.page-h p{color:#cfd3dc;margin:0}
+.tree{display:flex;flex-direction:column;align-items:center;gap:0}
+.root{background:var(--navy);color:var(--gold);border:1px solid var(--gold);padding:1rem 2rem;font-family:"Cormorant Garamond",serif;font-size:1.6rem;letter-spacing:.06em}
+.stem{width:1px;height:28px;background:var(--gold)}
+.tree .grid{width:100%;border-top:1px solid var(--gold);padding-top:28px}
+.card[aria-expanded=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+#detail{margin-top:1.5rem;padding:1.5rem;border:1px solid var(--gold);background:var(--card)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:760px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:.3rem;font-size:.9rem;font-weight:500}
+input,select,textarea{font:inherit;padding:.65rem;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chk{flex-direction:row;gap:.6rem;font-weight:400}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+.note{border-left:3px solid var(--gold);padding:.6rem 1rem;background:var(--card);color:var(--mute);font-size:.92rem;max-width:62ch}
+footer{background:var(--navy);color:#cfd3dc;padding:3rem 0 2rem;font-size:.92rem}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem}
+@media(max-width:800px){footer .cols{grid-template-columns:1fr 1fr}}
+footer h4{color:var(--gold);margin:0 0 .6rem;font-family:"Cormorant Garamond",serif;font-size:1.15rem}
+footer a{display:block;text-decoration:none;padding:.15rem 0}footer a:hover{color:var(--gold)}
+.legal{border-top:1px solid #2a3b5c;margin-top:2rem;padding-top:1rem}
+.ok{color:var(--gold);font-weight:600}
+@media(prefers-reduced-motion:no-preference){.hero svg .win{animation:glow 4s ease-in-out infinite alternate}}
+@keyframes glow{from{opacity:.35}to{opacity:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home" aria-label="Valgracia Holdings home" style="display:flex;align-items:center;gap:.6rem"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" fill="#0c1a30" stroke="#c8a96a"/><path d="M9 10l11 21 11-21" fill="none" stroke="#c8a96a" stroke-width="3"/><path d="M20 6v15" stroke="#c8a96a" stroke-width="2"/></svg>VALGRACIA</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"></nav>
+<a class="btn sm ghost" href="#invest-enquiry" style="color:var(--hink)">Investor Enquiries</a>
+</div></header>
+<main id="app" tabindex="-1"></main>
+<footer><div class="wrap">
+<div class="cols">
+<div><h4>Valgracia Holdings</h4><p>Strength to Build. Purpose to Serve. Grace to Lead.</p><p>International diversified holding company. Intended headquarters: Kenya.</p></div>
+<div><h4>Quick links</h4><span id="fq"></span></div>
+<div><h4>Businesses</h4><span id="fb"></span></div>
+<div><h4>Legal</h4><a href="#legal">Privacy Policy</a><a href="#legal">Terms of Use</a><a href="#legal">Cookie Policy</a><a href="#legal">Legal Disclaimer</a></div>
+</div>
+<div class="legal">© <span id="yr"></span> Valgracia Holdings. All Rights Reserved.</div>
+</div></footer>
+<script>
+/* ---- Client-editable settings ---- */
+const CONTACT_EMAIL = "alindamubarack@gmail.com"; // replace with the official company email
+const DEFAULT_STATUS = "Proposed subsidiary";
+const NEWS = []; // add {title, date, intro, link} items here
+const B = [
+["aurelle","AURELLE","Hospitality & Resorts","The Art of Exceptional Hospitality.",["Luxury hotels and resorts","Executive and presidential accommodation","Serviced apartments","Restaurants and dining","Hospitality management"]],
+["vigilantis","VIGILANTIS","Security & Protection","Prepared. Professional. Trusted.",["Executive and diplomatic protection","Security consultancy","Professional escort services","Specialist training academy","Corporate security solutions"]],
+["verdantis","VERDANTIS","Agriculture & Agrisystems","Growing Tomorrow, Intelligently.",["Commercial farming","Greenhouse production","Livestock and poultry","Agricultural technology","Food supply and distribution"]],
+["axiom","AXIOM TRANSIT","Transport & Logistics","Moving Business Forward.",["Commercial transport","Freight coordination","Fleet management","Warehousing","Regional logistics"]],
+["meridian","MERIDIAN","Education & Professional Development","Knowledge. Character. Excellence.",["Hospitality training","Leadership development","Business management","Security and technology education","Professional skills development"]],
+["nexora","NEXORA","Technology & Digital Infrastructure","Connecting What Comes Next.",["Enterprise technology","Secure communications","Network operations","Data services","Digital infrastructure"]],
+["vitacare","VITACARE","Healthcare","Care That Moves Life Forward.",["Medical centres","Hospital development","Emergency care","Diagnostics","Specialist medical services"]],
+["altavia","ALTAVIA","Aviation Services","Beyond Ordinary Journeys.",["Corporate aviation","Aircraft charter coordination","Helicopter service partnerships","Aviation support services"]],
+["grandora","GRANDORA","Events & Conventions","Where Great Moments Gather.",["International conferences","Diplomatic events","Corporate gatherings","Concerts and awards","Exhibitions and conventions"]],
+["terravant","TERRAVANT","Property & Developments","Building Places. Creating Possibilities.",["Commercial property","Residential developments","Mixed-use developments","Real estate investment","Property management"]]
+].map(([id,name,ind,tag,svc])=>({id,name,ind,tag,svc,status:DEFAULT_STATUS}));
+const FUT=[["SOLVANTA","Energy & Renewable Power"],["HARVESTA","Food Production & Processing"],["INNOVARA","Research & Innovation"]];
+const NAV=[["home","Home"],["about","About Us"],["group","Our Group"],["businesses","Our Businesses"],["sentinel","Flagship Development"],["invest","Investment & Partnerships"],["news","News & Insights"],["contact","Contact"]];
+const SENT_STATUS="Proposed Development — Planning and Strategic Development.";
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const bcards=(tag="a")=>B.map(b=>`<a class="card" href="#b-${b.id}"><h3>${b.name}</h3><p>${b.ind}</p><span class="chip">${b.status}</span></a>`).join("");
+const head=(t,s)=>`<div class="page-h"><div class="wrap"><h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">${t}</h1><p>${s}</p></div></div>`;
+const skyline=`<svg viewBox="0 0 400 420" role="img" aria-label="Illustration of twin towers">
+<g fill="none" stroke="#c8a96a" stroke-width="1.5"><rect x="110" y="60" width="70" height="330"/><rect x="220" y="100" width="70" height="290"/><rect x="60" y="230" width="50" height="160"/><rect x="290" y="250" width="50" height="140"/><path d="M30 390H370M145 60V30M255 100V70"/></g>
+<g class="win" fill="#c8a96a" opacity=".7">${[0,1,2,3,4,5,6,7,8,9,10,11,12,13].map(i=>`<rect x="122" y="${78+i*22}" width="46" height="2"/><rect x="232" y="${118+i*19}" width="46" height="2"/>`).join("")}</g></svg>`;
+const enquiry=(id,opts,extra="")=>`<form id="${id}" novalidate>
+<label>Full name<input name="Full name" required autocomplete="name"></label>
+<label>Organization<input name="Organization" autocomplete="organization"></label>
+${extra}
+<label>Email address<input name="Email" type="email" required autocomplete="email"></label>
+<label class="full">${opts[0]}<select name="${opts[0]}">${opts[1].map(o=>`<option>${o}</option>`).join("")}</select></label>
+<label class="full">Message<textarea name="Message" rows="5" required></textarea></label>
+<label class="chk full"><input type="checkbox" name="consent" required> I agree to the privacy policy.</label>
+<div class="full"><button class="btn" type="submit">Send enquiry</button><p id="${id}-msg" role="status" class="ok" style="margin:1rem 0 0"></p></div></form>`;
+const invForm=enquiry("f-inv",["Area of interest",["General group investment","Sentinel City","Hospitality","Security","Agriculture","Technology","Property development","Healthcare","Education","Other strategic partnerships"]],
+`<label>Position or designation<input name="Position"></label><label>Country<input name="Country" autocomplete="country-name"></label><label>Telephone number<input name="Telephone" type="tel" autocomplete="tel"></label><label>Type of proposed engagement<input name="Engagement"></label>`);
+const conForm=enquiry("f-con",["Enquiry type",["General enquiries","Investment enquiries","Business partnerships","Media enquiries","Careers","Project enquiries"]],`<label class="full">Subject<input name="Subject"></label>`);
+const R={
+home:()=>`<div class="hero"><div class="wrap"><div><h1>Valgracia Holdings</h1><div class="tag">Strength to Build. Purpose to Serve. Grace to Lead.</div>
+<p>An international diversified holding company focused on building independent enterprises, developing strategic investments, and creating lasting value across industries and markets.</p>
+<div class="row"><a class="btn" href="#group">Discover Our Group</a><a class="btn ghost" href="#businesses">Explore Our Businesses</a></div>
+<p style="margin-top:1.2rem"><a href="#invest">Investment & Strategic Partnerships</a></p></div>${skyline}</div></div>
+<section><div class="wrap"><h2>Building Enterprises. Developing Opportunities. Creating Lasting Value.</h2>
+<p>Valgracia Holdings is an emerging diversified holding company with a vision to develop and oversee a portfolio of independent businesses across strategic economic sectors.</p>
+<p>Through a structured approach to enterprise development, strategic partnerships, and investment, the group seeks to build commercially sustainable businesses while contributing to economic growth, innovation, and institutional development.</p>
+<p>With its intended headquarters in Kenya, Valgracia Holdings is developing a foundation for regional and international expansion.</p>
+<a class="btn" href="#about">About Valgracia Holdings</a></div></section>
+<section class="alt"><div class="wrap"><h2>Our Group at a Glance</h2><p>Businesses are labelled by their actual status. Proposed businesses are not yet operating.</p><div class="grid">${bcards()}</div></div></section>
+<section><div class="wrap"><h2>Sentinel City</h2><h3>A Destination for Leadership and Excellence.</h3>
+<p>Sentinel City is the proposed flagship development of Valgracia Holdings, envisioned as an integrated international destination for hospitality, diplomatic engagement, executive accommodation, business, leadership, and major international gatherings.</p>
+<p>Planned for development in Kenya, the project represents the group’s long-term ambition to create a distinctive environment for international collaboration, institutional engagement, and premium hospitality.</p>
+<div class="row"><a class="btn" href="#sentinel">Explore Sentinel City</a><a class="btn ghost" href="#sentinel-enquiry">Strategic Project Enquiries</a></div></div></section>
+<section class="alt"><div class="wrap"><h2>Building Value Through Strategic Enterprise</h2>
+<p>Valgracia Holdings seeks to develop businesses with clear commercial purpose, strong management foundations, and the potential to contribute lasting economic value.</p>
+<div class="three"><div><h3>Strategic Investment</h3><p>Disciplined investment with clear commercial purpose.</p></div><div><h3>Independent Enterprise</h3><p>Each business keeps its own identity and specialist management.</p></div><div><h3>Long-Term Value Creation</h3><p>Responsible growth that builds lasting economic value.</p></div></div></div></section>
+<section><div class="wrap"><h2>Building Partnerships That Move Ambition Forward</h2>
+<p>We welcome engagement with investors, institutions, technology providers, development partners, and organizations whose expertise and strategic objectives align with our long-term vision.</p>
+<a class="btn" href="#invest">Explore Investment & Partnerships</a></div></section>
+<section class="alt"><div class="wrap"><h2>Latest News & Developments</h2>${newsList()}<p><a href="#news">All news and insights</a></p></div></section>
+<section style="text-align:center"><div class="wrap"><h2>The Future Is Built With Purpose.</h2><p style="margin-inline:auto">At Valgracia Holdings, we believe lasting progress is created through courage, enterprise, responsible leadership, and a commitment to meaningful impact.</p><a class="btn" href="#contact">Connect With Us</a></div></section>`,
+about:()=>head("About Us","The parent company behind an independent group of enterprises.")+`<section><div class="wrap">
+<h2>Who we are</h2><p>Valgracia Holdings is a diversified holding company. It is the parent company responsible for strategic direction, ownership, investment oversight, governance, and long-term expansion. Its subsidiaries are separate businesses with their own identities and descriptions.</p>
+<div class="three"><div><h3>Vision</h3><p>To build an internationally respected group of enterprises and institutions that contribute to economic progress, innovation, opportunity, and lasting value.</p></div><div><h3>Mission</h3><p>To establish, develop, and oversee independent businesses through strategic investment, responsible leadership, innovation, and partnerships that create sustainable commercial and social value.</p></div><div><h3>Headquarters</h3><p>Kenya is the intended location. An office address will be published once an official corporate office is established and approved for public listing.</p></div></div></div></section>
+<section class="alt"><div class="wrap"><h2>What Valgracia means</h2><div class="three"><div><h3>Valor</h3><p>Courage, strength, leadership, and ambition.</p></div><div><h3>Purpose</h3><p>Developing abilities, building institutions, and creating meaningful opportunities.</p></div><div><h3>Grace</h3><p>Integrity, humility, generosity, responsibility, and service.</p></div></div></div></section>
+<section><div class="wrap"><h2>Core values</h2><div class="grid">${["Integrity","Courage","Excellence","Innovation","Accountability","Professionalism","Responsibility","Service","Long-term thinking"].map(v=>`<div class="card"><h3 style="margin:0">${v}</h3></div>`).join("")}</div>
+<h2 style="margin-top:3rem">Leadership & governance</h2><p class="note">Founder, director, and governance information will be published here once appointments are confirmed.</p></div></section>`,
+group:()=>head("Our Group","How Valgracia Holdings connects to its businesses.")+`<section><div class="wrap"><p>Valgracia Holdings is the parent company overseeing a portfolio of independently positioned businesses. Each subsidiary is intended to maintain its own market identity, specialist management, and operating strategy while remaining connected to the wider group through ownership, governance, and strategic oversight.</p>
+<p>Select a business to see its summary.</p>
+<div class="tree"><div class="root">VALGRACIA HOLDINGS</div><div class="stem"></div>
+<div class="grid">${B.map(b=>`<button class="card" data-b="${b.id}" aria-expanded="false" aria-controls="detail"><h3>${b.name}</h3><p>${b.ind}</p><span class="chip">${b.status}</span></button>`).join("")}</div></div>
+<div id="detail" hidden tabindex="-1"></div>
+<p style="margin-top:2rem"><a class="btn" href="#sentinel">Sentinel City, flagship development</a></p></div></section>`,
+businesses:()=>head("Our Businesses","Each business has its own profile within the group.")+`<section><div class="wrap"><div class="grid">${bcards()}</div>
+<h2 style="margin-top:3rem">Future proposed businesses</h2><p>These are future opportunities. They are not operating companies.</p>
+<div class="grid">${FUT.map(f=>`<div class="card"><h3>${f[0]}</h3><p>${f[1]}</p><span class="chip">Future venture</span></div>`).join("")}</div></div></section>`,
+sentinel:()=>head("Sentinel City","A Destination for Leadership and Excellence.")+`<section><div class="wrap"><p class="note"><strong>${SENT_STATUS}</strong></p><br>
+<p>Sentinel City is the proposed flagship development of Valgracia Holdings, envisioned as a premium international destination bringing together hospitality, diplomatic engagement, executive accommodation, business, leadership, and institutional collaboration.</p>
+<h2>Planned components</h2><div class="grid">${["Twin executive and diplomatic towers","Luxury hospitality and serviced residences","Sentinel Peace and Leadership Center","International conference and meeting facilities","Events and conventions precinct","Medical and emergency response facilities","Executive protection and security infrastructure","Sports, wellness, and recreation facilities","Technology and communications infrastructure","Commercial and supporting services"].map(c=>`<div class="card"><h3 style="margin:0;font-size:1.2rem">${c}</h3></div>`).join("")}</div>
+<h2 style="margin-top:3rem">Vision</h2><p>An environment where international leaders, institutions, business organizations, and invited guests can meet, work, stay, and take part in high-level engagements.</p>
+<h2 id="sentinel-enquiry">Project enquiries</h2><p>For investors, developers, contractors, technology providers, and strategic partners.</p>${enquiry("f-sen",["Type of enquiry",["Investor","Developer","Contractor","Technology provider","Strategic partner"]])}</div></section>`,
+invest:()=>head("Investment & Partnerships","Investing in Enterprise. Building Long-Term Value.")+`<section><div class="wrap"><p>Valgracia Holdings approaches investment through a diversified philosophy: independent subsidiary development, project-specific opportunities, strategic joint ventures, institutional partnerships, technology and infrastructure collaboration, and international expansion.</p>
+<h2>Investment areas</h2><div class="grid">${["Hospitality and tourism","Agriculture and agribusiness","Security and professional services","Property and infrastructure","Technology and communications","Healthcare","Education and professional development","Sentinel City flagship development"].map(c=>`<div class="card"><h3 style="margin:0;font-size:1.2rem">${c}</h3></div>`).join("")}</div>
+<h2 style="margin-top:3rem">Project-specific structure</h2><p>Major projects may be structured through dedicated project companies. Sentinel City is intended to have its own project company. Taking part in one project does not automatically give ownership in Valgracia Holdings or its unrelated subsidiaries.</p>
+<p class="note">Nothing on this website is an offer of securities or a guarantee of returns. No investor commitments, partnerships, or endorsements are claimed.</p>
+<h2 id="invest-enquiry" style="margin-top:3rem">Investor enquiry</h2>${invForm}</div></section>`,
+news:()=>head("News & Insights","Corporate announcements, project milestones, and publications.")+`<section><div class="wrap">${newsList()}</div></section>`,
+contact:()=>head("Contact","Valgracia Holdings, International Diversified Holding Company.")+`<section><div class="wrap"><p>Headquarters: Kenya (intended location; official address to be added when established).</p><p class="note">Telephone, correspondence address, and social media accounts will be added once confirmed.</p><br>${conForm}</div></section>`,
+legal:()=>head("Legal","Privacy, terms, cookies, and disclaimer.")+`<section><div class="wrap"><p class="note">Placeholder. The final Privacy Policy, Terms of Use, Cookie Policy, and Legal Disclaimer must be supplied by the company’s legal adviser before launch.</p></div></section>`
+};
+function newsList(){return NEWS.length?`<div class="grid">${NEWS.map(n=>`<a class="card" href="${esc(n.link||"#news")}"><h3>${esc(n.title)}</h3><p>${esc(n.date)}</p><p>${esc(n.intro)}</p></a>`).join("")}</div>`:`<p class="note">No announcements yet. Approved company news will appear here.</p>`}
+function bpage(b){return head(b.name,b.ind)+`<section><div class="wrap"><span class="chip">${b.status}</span><h2 style="margin-top:1rem">${b.tag}</h2>
+<p>${b.name} is a proposed business within the Valgracia Holdings group, focused on ${b.ind.toLowerCase()}. It is intended to keep its own market identity and specialist management, connected to the group through ownership, governance, and strategic oversight.</p>
+<h3>Proposed services and activities</h3><ul>${b.svc.map(s=>`<li>${s}</li>`).join("")}</ul>
+<p><em>A Valgracia Holdings Company</em></p><div class="row"><a class="btn" href="#invest-enquiry">Partnership enquiry</a><a class="btn ghost" href="#group" style="color:var(--ink)">Back to the group</a></div></div></section>`}
+/* ---- Router ---- */
+const names=NAV.map(n=>n[0]).concat(["legal"]);
+function route(){
+ let h=location.hash.slice(1)||"home",anchor=null;
+ if(h==="sentinel-enquiry"){anchor=h;h="sentinel"}
+ if(h==="invest-enquiry"){anchor=h;h="invest"}
+ let html;const b=h.startsWith("b-")&&B.find(x=>x.id===h.slice(2));
+ if(b){html=bpage(b);document.title=b.name+" | Valgracia Holdings"}
+ else{if(!names.includes(h))h="home";html=R[h]();document.title=(h==="home"?"Valgracia Holdings":NAV.find(n=>n[0]===h)?.[1]+" | Valgracia Holdings")}
+ app.innerHTML=html;
+ document.querySelectorAll("#nav a").forEach(a=>a.getAttribute("href")==="#"+(b?"businesses":h)?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ $("#nav").classList.remove("open");$("#menu").setAttribute("aria-expanded","false");
+ if(anchor){document.getElementById(anchor)?.scrollIntoView()}else window.scrollTo(0,0);
+}
+$("#nav").innerHTML=NAV.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+$("#fq").innerHTML=NAV.slice(1).map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join("");
+$("#fb").innerHTML=B.map(b=>`<a href="#b-${b.id}">${b.name}</a>`).join("");
+$("#yr").textContent=new Date().getFullYear();
+$("#menu").onclick=()=>{const o=$("#nav").classList.toggle("open");$("#menu").setAttribute("aria-expanded",o)};
+app.addEventListener("click",e=>{
+ const c=e.target.closest("[data-b]");if(!c)return;
+ const b=B.find(x=>x.id===c.dataset.b),d=$("#detail");
+ document.querySelectorAll("[data-b]").forEach(x=>x.setAttribute("aria-expanded",x===c));
+ d.hidden=false;d.innerHTML=`<h3>${b.name}</h3><p><strong>${b.ind}</strong> · ${b.status}</p><p>${b.tag}</p><a class="btn sm" href="#b-${b.id}">Explore Business</a>`;d.focus();
+});
+const FORM_ENDPOINT="https://formspree.io/f/mqpbaend";
+app.addEventListener("submit",async e=>{
+ e.preventDefault();const f=e.target;
+ if(!f.checkValidity()){f.reportValidity();return}
+ const fd=new FormData(f),msg=document.getElementById(f.id+"-msg");
+ const topic=fd.get("Area of interest")||fd.get("Enquiry type")||fd.get("Type of enquiry")||"General";
+ fd.set("_subject","Website enquiry: "+topic);
+ msg.textContent="Sending…";
+ try{
+  const r=await fetch(FORM_ENDPOINT,{method:"POST",headers:{Accept:"application/json"},body:fd});
+  if(!r.ok)throw new Error();
+  f.innerHTML='<p class="ok" role="status" style="grid-column:1/-1;font-size:1.25rem">Thank you. Your enquiry has been sent. We will reply by email.</p>';
+ }catch(err){
+  let body="";fd.forEach((v,k)=>{if(k!=="consent"&&k!=="_subject")body+=k+": "+v+"\n"});
+  location.href=`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Website enquiry: "+topic)}&body=${encodeURIComponent(body)}`;
+  msg.textContent="The enquiry could not be sent directly. Your email app should open with it ready. Press Send there to finish.";
+ }
+});
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
